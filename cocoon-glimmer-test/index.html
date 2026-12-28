@@ -1,0 +1,217 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#0d1028"><title>Cocoon Glimmer — Awakening of Colors</title>
+<style>
+:root{color-scheme:dark;--night:#10132c;--panel:#151a32;--ink:#f7f1ec;--muted:#c0b9d3;--gold:#e5c99c;--border:#c1a77a45;--pink:#f2aee1}
+[hidden]{display:none!important}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 0%,#27214b 0%,#10132c 38%,#080c1c 100%);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;line-height:1.7}button{font:inherit;cursor:pointer;color:inherit}button:focus-visible{outline:3px solid #f5c2ed;outline-offset:3px}button:disabled{opacity:.6;cursor:wait}button,i{touch-action:manipulation}button:active{transform:translateY(1px)}.wrap{max-width:980px;margin:auto;padding:20px 20px 40px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 16px}.brand{font:clamp(21px,3vw,31px) Georgia,serif;letter-spacing:.07em;color:#f5e2bd}.brand small{display:block;font:11px sans-serif;color:#c8bbd8;letter-spacing:.13em;margin-top:4px}.smallbtn{background:none;border:1px solid var(--border);border-radius:999px;padding:8px 16px;color:var(--muted);font-size:13px}.progress{display:flex;gap:6px;margin:0 0 14px}.progress span{height:3px;flex:1;border-radius:8px;background:#ffffff18}.progress .done{background:linear-gradient(90deg,#d1a3ea,#f6d19c)}.progress .active{background:#ffe8bd;box-shadow:0 0 10px #f7c7d2}
+.panel{border:1px solid var(--border);border-radius:18px;overflow:hidden;background:#13172bde;box-shadow:0 18px 60px #05071470}.landing{position:relative;min-height:580px;display:grid;align-items:end;overflow:hidden}.landing .bg{position:absolute;width:100%;height:100%;object-fit:cover;opacity:.94}.landing:after{content:'';position:absolute;inset:0;background:linear-gradient(0deg,#070b20 0%,#071121cb 31%,transparent 78%);pointer-events:none}.landing-inner{position:relative;z-index:1;text-align:center;padding:32px 22px 48px}.landing h1{font:clamp(45px,9vw,78px)/1.03 Georgia,serif;letter-spacing:-.035em;margin:0;color:#fff4dc;text-shadow:0 3px 28px #111}.sub{color:#edd2b0;letter-spacing:.14em;font:clamp(12px,2.6vw,19px) Georgia,serif;margin:8px 0 20px}.lead{margin:0 auto 24px;max-width:480px;font-size:15px;color:#f2eaf6}.cta{border:1px solid #eed8a6;background:linear-gradient(120deg,#f1dfb8,#cba7d6);color:#21142a;font-weight:bold;border-radius:999px;padding:12px 28px;min-height:48px;box-shadow:0 6px 20px #12051f70}.cta:hover{filter:brightness(1.08)}.fine{font-size:12px;color:var(--muted);margin-top:12px}.stage{display:grid;grid-template-columns:1fr 1fr;min-height:520px}.scene{position:relative;overflow:hidden;background:#15172b;min-height:280px;display:flex;align-items:center;justify-content:center}.scene>img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}.scene.fairy-day>img{object-position:50% 50%}.scene>img.baby-sprite{position:absolute;inset:auto;left:50%;bottom:16%;height:min(48%,320px);width:auto;max-width:65%;object-fit:contain;transform:translateX(-50%);filter:drop-shadow(0 8px 7px #3b391b58);z-index:1;pointer-events:none}.intro .scene>img.baby-sprite{height:min(58%,330px)}.intro .story{gap:18px}.intro .speech{font-size:17px}.intro .cta{align-self:flex-start}.intro .narrative{line-height:1.9}@media(max-width:700px){.scene>img.baby-sprite,.intro .scene>img.baby-sprite{height:67%;bottom:13%;max-width:50%}.intro .cta{align-self:stretch}}.scene .tap{position:absolute;inset:0;background:none;border:0;padding:0;width:100%;z-index:2}.hint{position:absolute;bottom:10px;right:10px;font-size:11px;background:#090d22aa;border:1px solid #fff3;border-radius:99px;padding:4px 9px;z-index:1}.bubble{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);width:max-content;max-width:90%;border-radius:15px;background:#fff8e7;color:#3c2842;padding:10px 18px;font-weight:600;font-size:14px;z-index:4;box-shadow:0 4px 25px #2225;pointer-events:none}.story{padding:clamp(18px,4vw,32px);display:flex;flex-direction:column;justify-content:center;gap:12px}.chapter{font-size:12px;letter-spacing:.15em;color:var(--gold);margin:0}.story h2{font:clamp(24px,3.2vw,34px) Georgia,"Yu Mincho",serif;margin:0 0 2px;line-height:1.35;font-weight:500;color:#fae9cc}.narrative{font-size:14px;color:var(--muted);margin:0;white-space:pre-line}.speech{white-space:pre-line;border-left:2px solid #d9b9ef;padding:9px 0 9px 14px;color:#fff3e2;font-size:16px;margin:0}.ask{font-size:14px;margin:3px 0;color:var(--gold);font-weight:600}.options{display:grid;grid-template-columns:1fr;gap:8px}.options.two{grid-template-columns:repeat(2,minmax(0,1fr))}.choice{background:#ffffff08;border:1px solid #d6bfe32e;border-radius:10px;padding:11px 13px;min-height:48px;text-align:left;display:flex;gap:10px;align-items:center;line-height:1.5;font-size:14px;transition:background .18s,border-color .18s}.choice:hover{background:#e4bfd51b;border-color:#e5c99c99}.choice:focus-visible{outline-offset:1px}.choice .emoji{font-size:21px;min-width:28px;text-align:center}.food-choice{display:flex;flex-direction:column;gap:4px;text-align:center;padding:7px 5px;font-size:13px}.food-sprite{width:75px;height:75px;background-size:400% 200%;background-repeat:no-repeat;display:block}.backrow{margin-top:6px;display:flex;justify-content:space-between}.back{padding:6px 0;background:none;color:var(--muted);border:0;font-size:13px}.result{display:grid;grid-template-columns:minmax(250px,360px) 1fr;gap:28px;padding:24px}.result-art{text-align:center}.preview{width:100%;aspect-ratio:941/1672;background:#070b1c;border-radius:14px;box-shadow:0 6px 32px #0007;object-fit:contain;display:block}.tabs{display:flex;gap:6px;margin:12px 0}.tab{flex:1;padding:8px 6px;font-size:12px;border-radius:8px;border:1px solid #d2bce344;background:#ffffff06}.tab.selected{background:#f1ddba;color:#231a2b;border-color:#f1ddba}.download{width:100%;margin-top:4px}.result-copy h2{font:clamp(25px,4vw,39px) Georgia,"Yu Mincho",serif;margin:6px 0;line-height:1.25;color:#f9e4c6}.result-copy h3{font-size:16px;color:#f7e3c7;margin:22px 0 6px}.result-copy p{font-size:14px;margin:10px 0}.eng{color:#c1a0df;font-family:Georgia,serif;font-style:italic}.colors{display:flex;gap:5px;margin:18px 0 10px}.swatch{flex:1;height:43px;border-radius:9px;box-shadow:inset 0 0 0 1px #fff5}.key{display:flex;flex-wrap:wrap;gap:7px}.pill{background:#f6e3c412;color:#f8e2cf;border:1px solid #e8cfa62e;border-radius:50px;padding:3px 10px;font-size:12px}.colorlist{display:grid;gap:10px}.coloritem{display:flex;gap:12px;align-items:center}.dot{width:34px;height:34px;border-radius:50%;flex:none;box-shadow:inset 0 0 0 1px #fff5}.coloritem small{color:var(--muted);display:block;font-size:12px}.coloritem b{font-size:14px}.lastwords{background:#f2ceee0b;border:1px solid #cfa7df36;border-radius:12px;padding:12px 16px;margin-top:18px}.foot{margin:18px 0;text-align:center;font-size:11px;color:#a6a0bf}.fade{animation:appear .45s ease both}@keyframes appear{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}.spark .scene:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 56% 56%,#fff9 0%,transparent 60%);mix-blend-mode:screen;pointer-events:none;animation:breath 4s ease-in-out infinite}@keyframes breath{0%,100%{opacity:.1}50%{opacity:.5}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}@media(max-width:700px){.wrap{padding:12px 12px 28px}.top{margin-bottom:12px}.stage{grid-template-columns:1fr;min-height:0}.scene{min-height:0;aspect-ratio:16/9}.story{padding:19px;gap:10px}.landing{min-height:75vh}.landing-inner{padding:24px 16px 36px}.result{grid-template-columns:1fr;gap:20px;padding:16px}.result-art{max-width:345px;margin:auto;width:100%}.preview{max-height:65vh;width:100%}.story h2{font-size:25px}.smallbtn{padding:6px 11px}.food-sprite{width:55px;height:55px}.food-choice{min-height:82px}.result-copy h2{font-size:30px}}
+.meal-progress{display:flex;align-items:center;gap:10px;color:var(--gold);font-size:13px;margin:0}.meal-progress .meal-dots{display:flex;gap:6px}.meal-dot{width:13px;height:13px;display:inline-block;border:1px solid #d9c8a9;border-radius:50%;background:#ffffff12}.meal-dot.eaten{background:#ecc6c6;box-shadow:0 0 8px #eab7d855}.food-reaction{display:flex;gap:16px;align-items:center;padding:13px 15px;border:1px solid #efdbba33;border-radius:12px;background:#fff4d907}.food-reaction .food-sprite{width:76px;height:76px;flex:none}.food-reaction .food-name{color:#ffe9d0;font-weight:600}.food-reaction .food-note{font-size:13px;color:var(--muted)}.meal-actions{display:flex;flex-direction:column;gap:10px}.scene>img.baby-sprite.pose-wide{height:min(45%,320px);width:auto;max-width:75%;bottom:14%}.scene>img.baby-sprite.sleep-pose{height:min(36%,270px);width:auto;max-width:76%;bottom:15%}.scene>img.baby-sprite.munch{animation:munch .32s ease-in-out 3}.chosen-food{position:absolute;left:73%;bottom:31%;width:76px;height:76px;z-index:3;filter:drop-shadow(0 3px 7px #52361955);pointer-events:none;animation:offering 1s ease-in-out both}.meal-palette{display:flex;flex-wrap:wrap;gap:8px;margin:5px 0 12px}.meal-color{display:flex;align-items:center;gap:5px;color:var(--muted);font-size:12px}.meal-color i{display:inline-block;width:15px;height:15px;border-radius:50%;box-shadow:inset 0 0 0 1px #fff5}@keyframes munch{0%,100%{transform:translateX(-50%) scale(1)}50%{transform:translateX(-50%) scale(1.022,.985)}}@keyframes offering{0%{opacity:0;transform:translate(15px,10px) scale(.7)}35%{opacity:1;transform:translate(0,0) scale(1)}100%{opacity:0;transform:translate(-24px,-14px) scale(.32)}}@media(max-width:700px){.scene>img.baby-sprite.pose-wide{height:72%;bottom:10%;max-width:52%}.scene>img.baby-sprite.sleep-pose{height:59%;bottom:9%;max-width:53%}.chosen-food{width:51px;height:51px;left:72%;bottom:24%}.food-reaction .food-sprite{width:55px;height:55px}}.dream-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.dream-choice{flex-direction:column;justify-content:center;text-align:center;gap:16px;min-height:106px;padding:16px 10px}.dream-drop{display:inline-block;width:37px;height:37px;flex:none;border-radius:68% 0 68% 68%;transform:rotate(-45deg);background:radial-gradient(circle at 39% 25%,#fff 0%,#ffffffa8 9%,var(--drop) 40%,var(--drop) 64%,#ffffffcc 100%);border:1px solid #ffffffb0;box-shadow:0 0 16px var(--drop),inset 0 0 8px #fff8;position:relative}.dream-drop:after{content:"";position:absolute;width:8px;height:15px;border-radius:50%;background:#fff8;top:10px;left:5px;transform:rotate(20deg)}.dream-fall{position:absolute;z-index:5;left:50%;top:14%;pointer-events:none;width:28px;height:28px;animation:drip .85s ease-in both}.dream-fall:after{display:none}@keyframes drip{0%{opacity:0;transform:translate(-50%,0) rotate(-45deg) scale(.65)}18%{opacity:1;transform:translate(-50%,0) rotate(-45deg) scale(1)}75%{opacity:1;transform:translate(-50%,180px) rotate(-45deg) scale(.75)}100%{opacity:0;transform:translate(-50%,200px) rotate(-45deg) scale(2)}}@media(max-width:700px){.dream-choice{min-height:92px;gap:12px}.dream-drop{width:33px;height:33px}.dream-fall{animation:drip-mobile .85s ease-in both}}@keyframes drip-mobile{0%{opacity:0;transform:translate(-50%,0) rotate(-45deg) scale(.65)}18%{opacity:1;transform:translate(-50%,0) rotate(-45deg) scale(1)}75%{opacity:1;transform:translate(-50%,80px) rotate(-45deg) scale(.75)}100%{opacity:0;transform:translate(-50%,90px) rotate(-45deg) scale(2)}}html{min-height:100%;background:#080c1c}body{min-height:100vh;background-repeat:no-repeat;background-attachment:fixed}.js-notice{padding:24px;text-align:center} @supports (height: 75svh){@media(max-width:700px){.landing{min-height:75svh}}}</style></head><body><main class="wrap"><header class="top"><div class="brand">Cocoon Glimmer<small>AWAKENING OF COLORS</small></div><button class="smallbtn" id="restart" hidden>はじめから</button></header><div id="progress" class="progress" hidden aria-label="進行度"></div><div id="app" aria-live="polite"><p class="js-notice">グリマラちゃんの世界を準備しています…</p></div><noscript><p class="js-notice">ゲームを遊ぶにはJavaScriptを有効にしたブラウザで開いてください。</p></noscript><footer class="foot">Mirabilis · ANIMA MUNDI　／　物語と色による自己発見の体験</footer></main>
+<script>
+const ASSETS={"awake":"assets/awake.webp","butterfly":"assets/butterfly.webp","cocoon":"assets/cocoon.webp","day":"assets/day.webp","dissolve":"assets/dissolve.webp","fairy":"assets/fairy.webp","food":"assets/food.webp","night":"assets/night.webp","rebuild":"assets/rebuild.webp","white":"assets/white.webp","wing":"assets/wing.webp","babySprite":"assets/babySprite.webp","curious":"assets/curious.webp","happy":"assets/happy.webp","full":"assets/full.webp","wonder":"assets/wonder.webp","eat":"assets/eat.webp","sleep":"assets/sleep.webp","poka":"assets/poka.webp","freedom":"assets/freedom.webp","life":"assets/life.webp","echo":"assets/echo.webp","adult":"assets/adult.webp"};
+const C=(text,hex,name,key,tip,reaction,emoji='')=>({text,hex,name,key,tip,reaction,emoji});
+const food=[
+ C('朝露','#8cd9e7','アクア','澄んだ心','少し立ち止まって気持ちを整えたいとき','「ちゅるん！ つめたくて、きらきらなの」'),
+ C('青い花の蜜','#718edc','ブルー','静けさ','自分の感覚を落ち着いて見つめたいとき','「あおいの、あまいの〜」'),
+ C('白い花の蜜','#f1e9db','ミルキーホワイト','余白','気持ちを軽くしたいとき','「まっしろ、ふわぁ……」'),
+ C('黄色い花の蜜','#f1c860','イエロー','好奇心','未知のことに一歩踏み出したいとき','「おひさまみたいなの！」'),
+ C('川の水','#78c1e4','スカイブルー','流れ','気持ちを自由に巡らせたいとき','「ちゅるちゅる。おみず、おいしいの」'),
+ C('赤い木の実','#d94e6c','ルビー','情熱','心にある大切な思いを育てたいとき','「むにゅっ、あまいの〜」'),
+ C('柔らかな若葉','#8cc77b','リーフグリーン','芽吹き','小さな変化を楽しみたいとき','「わかばってなあに？ もぐもぐなの」'),
+ C('春の花びら','#f3bfd6','桜色','優しさ','自分にも誰かにも優しくありたいとき','「わぁ、ひらひらなの〜。いいにおいなの」')
+];
+const places=[
+ C('木漏れ日の森','#669d75','フォレストグリーン','調和','自然のリズムを感じたいとき','「ひかりが、はっぱのあいだから、おちてくるの！」','🌿'),
+ C('水音のする小川','#439cbe','リバーブルー','柔軟さ','心の流れを感じたいとき','「おみずが、おはなししてるの？」','🫧'),
+ C('風に揺れる花畑','#eab35c','ハニーゴールド','豊かさ','新しい喜びを見つけたいとき','「おはな、いっぱいなの！」','🌼'),
+ C('光る石が眠る洞窟','#493b9c','インディゴ','探究','静かに思考を深めたいとき','「くらいの……？ でも、ぴかぴかなの！」','✨')
+];
+const replies=[
+ C('ずっと誰かに見つけてもらいたかったのかもね。','#c9a1cc','モーヴ','思いやり','心をそっと開きたいとき','「みつけたよ、ここにいたのね」'),
+ C('遠い宇宙のお話をしているのかもね。','#305aab','コズミックブルー','未知','まだ知らない世界に目を向けたいとき','「うちゅうって、なあに？ とおいの？」'),
+ C('自分がここにいるよって伝えているのかもね。','#b575d1','アメジスト','存在','自分自身を大切にしたいとき','「わたしも、ここにいるの！」'),
+ C('うーん、なんて言ってるんだろうね。一緒に聞いてみようか。','#71b7ae','翡翠色','傾聴','小さな声に耳を傾けたいとき','「しーっ……きこえるの？」')
+];
+const dreams=[
+ C('星めぐり','#776bce','アイリス','冒険','新しい発見を探したいとき','「……おほしさま、きらきらなの……」','🌌'),
+ C('なつかしいぬくもり','#e7a8ba','ローズ','記憶','大切な思いに寄り添いたいとき','「……ぽかぽかなの……」','🌙'),
+ C('風のゆくえ','#8fcfe8','空色','自由','自分のペースを取り戻したいとき','「……かぜ、ふわふわなの……」','🕊️'),
+ C('いのちのささやき','#49b9a9','ターコイズ','生命','新しい繋がりを感じたいとき','「……ちいさなこえ、きこえるの……」','🌱')
+];
+const alive=[
+ C('心に浮かんだものを、音や絵や言葉にできたとき。','#d32998','マゼンダ','創造','内なる思いを表現したいとき','「こころのなかのもの、おそとにだせるの？」'),
+ C('大切な誰かと、気持ちが通じ合ったとき。','#ec8796','コーラル','共感','大切な人と気持ちを分かち合いたいとき','「こころとこころ、つながるの？」'),
+ C('知らなかった世界に出会って、わくわくしたとき。','#7369d9','バイオレット','発見','知りたい気持ちを大切にしたいとき','「わぁ、もっとしりたいの！」'),
+ C('風や木々、生命の気配に包まれているとき。','#55bf93','エメラルド','共生','身近な生命に意識を向けたいとき','「みんな、いっしょなの？」'),
+ C('自分の好きなほうへ、自由に進めるとき。','#e5ad58','アンバー','自律','自分らしく選びたいとき','「すきなほうに、いっていいの？」')
+];
+const gifts=[
+ {...C('見たことのない、きれいなもの','#f8e8d4','オパールホワイト','独自性','心に余白を残して新しい表現を探したいとき','「まだだれも、みたことのない、きれいなの？」','✨'),title:'まだ見ぬ世界の創造者',en:'The Unseen Wonder',poss:'一見関係のないものの間に繋がりを見つけ、まだ形のないものに新しい表現を与えていくこと。不思議に思う心そのものが、創造の原動力になるかもしれません。',quote:'まだないものは、ないんじゃなくて、まだうまれてないの？'},
+ {...C('こころがぽかぽかするもの','#e9b5a4','ピーチ','温もり','穏やかな繋がりを育てたいとき','「いっしょだと、ぽかぽかなの」','🕯️'),title:'ぬくもりを灯すひと',en:'The Gentle Lantern',poss:'あなたの小さな気づきや言葉が、誰かの気持ちをそっと照らすこと。優しさを外へ向けるとき、自分にも同じ優しさを向けてみてください。',quote:'ちいさなひかりでも、あったかいの？'},
+ {...C('「やってみよう！」って思える勇気','#f1c067','サンゴールド','勇気','初めての一歩を選びたいとき','「ちょっと、どきどきするの」','🌈'),title:'自分の空をひらくひと',en:'The Open Sky',poss:'まだ慣れない道でも、自分が大事にしたいものを思い出して一歩を選ぶこと。小さな勇気が新しい景色へと繋がるかもしれません。',quote:'ちいさくても、いっぽは、いっぽなの？'},
+ {...C('いきものの不思議や、出会えた喜び','#91cbb2','ジェイド','畏敬','自然の中で喜びを見つけたいとき','「いきてるって、ふしぎなの！」','🌱'),title:'生命のきらめきを見つけるひと',en:'The Living Wonder',poss:'いつもの世界に隠れた小さな不思議を見つけ、その喜びを分かち合うこと。身近な生命のリズムが新しい気づきの始まりになるかもしれません。',quote:'ちいさなものにも、おっきなせかいがあるの？'},
+ {...C('ことばにできない気もちをつなぐ音','#b69be2','ラベンダー','共鳴','心にある響きを見つめたいとき','「きこえないこえも、あるの？」','🎶'),title:'見えない声を繋ぐひと',en:'The Quiet Echo',poss:'言葉だけでは伝えきれない思いを、音や色や小さな行動に変えること。表現を通して思いが響き合う可能性を大切にしてみてください。',quote:'きこえないこえも、こころにとどくの？'}
+];
+let screen=-2, answers=[], meals=[], mealPhase='choose', style=0, renderId=0, tapCount=0;
+const app=document.getElementById('app'), progress=document.getElementById('progress'), restart=document.getElementById('restart');
+const steps=[
+ {ch:'第1章　小さな目覚め',title:'朝露の庭',img:'day',baby:true,n:'朝露がきらめくお庭。葉っぱから顔をのぞかせ、グリマラちゃんがあなたを見上げました。',s:'「ふぁ〜……おなかすいたの」\n「きょうは、なにをもぐもぐするの？」',q:'ごはんをあげる',opts:food,food:true},
+ {ch:'第1章　小さな目覚め',title:'はじめてのおさんぽ',img:'day',baby:true,n:'ひと休みして元気になったグリマラちゃんは、ほっぺをすり寄せます。やさしい風が通り抜けました。',s:'「ふぁ〜……よくねむったの！」\n「あっちになにがあるの？」',q:'どこへ連れていってあげる？',opts:places,two:true},
+ {ch:'第1章　小さな目覚め',title:()=>places[answers[1]].text,img:()=>answers[1]===3?'night':'day',baby:true,n:()=>answers[1]===3?'洞窟の奥。まるで星空のような石が、一つだけ明滅しています。':'歩いていると、足元に不思議な小さな光が見えました。そっと明滅しています。',s:()=>places[answers[1]].reaction+'\n「このこ、なにかおはなししてるの？」',q:'なんて答えてあげる？',opts:replies},
+ {ch:'第2章　眠りの入り口',title:'ねむねむの夜',img:'cocoon',n:'お庭に帰る頃には、すっかり夜。スズランのランプが灯ります。グリマラちゃんは葉っぱに包まれて、少し長い眠りに入るみたい。',s:()=>replies[answers[2]].reaction+'\n「ふぁ〜……ねむねむなの」\n「……すぅ……すぅ……」',q:'そっと、夢の雫を落としてあげてね。',opts:dreams,drops:true,two:true},
+ {ch:'第3章　色の目覚め',title:'光に還るとき',img:'dissolve',n:'深い眠りの中、グリマラちゃんの体が白い光に溶けていきます。消えるのではなく、新しい形になるための静かな時間。',s:()=>dreams[answers[3]].reaction+'\n「なんか……とろとろなの……すぅ……」',next:'夢の中へ'},
+ {ch:'第3章　色の目覚め',title:'まっしろな夢',img:'white',n:'夢の中は、どこまでも真っ白。グリマラちゃんがゆっくりと目を開け、まわりを見渡しました。',s:'「……あれれ？ ここ、どこなの？」\n「まっしろなの……あなたも、ここにいるの？」',next:'うん、そばにいるよ'},
+ {ch:'第3章　色の目覚め',title:'小さな色の花火',img:'awake',n:'ひとつの細胞の奥で、小さな光がぽっと灯りました。やがて、隣の細胞でも色が弾け、白い世界へ広がっていきます。',s:'「あっ、ぴかってしたの！」\n「このいろ、しってるきがするの……」\n「わたしのなかに、あったの？」',next:'きれいだね。一緒に見ていよう'},
+ {ch:'第3章　色の目覚め',title:'色を思い出すとき',img:'awake',n:'色を思い出す細胞が、ひとつ、またひとつ。グリマラちゃんは光をそっと両手に集め、あなたのほうを見上げました。',s:'「きらきらって、あったかいの」\n「ねぇ、あなたは、どんなときにこころがきらきらするの？」',q:'どんなときに、きらきらを感じる？',opts:alive,answerIndex:4},
+ {ch:'第4章　形になる光',title:'ころころから、ふわふわへ',img:'rebuild',n:'色づいた細胞が少しずつ集まり、まだ見たことのない羽を形作ります。グリマラちゃんは不思議そうに背中を振り返りました。',s:()=>alive[answers[4]].reaction+'\n「もしかして、わたし、ふわふわできちゃうんじゃない？」\n「そしたら、どんなきらきらをおすそわけしよう？」',q:'どんなきらきらをおすそわけする？',opts:gifts,answerIndex:5},
+ {ch:'最終章　羽化',title:'わたしの色',img:'rebuild',n:'色の粒が集まり、この世界に一枚だけの羽になりました。グリマラちゃんは小さく息をして、そっと羽を広げます。',s:()=>gifts[answers[5]].reaction+'\n「……あっ！ ふわふわ、できちゃうの！」',next:'羽をひらく'}
+];
+const evaluate=v=>typeof v==='function'?v():v;
+function save(){try{localStorage.setItem('cocoon-glimmer-v4',JSON.stringify({screen,answers,meals,mealPhase,style}))}catch{}}
+function reset(){screen=-2;answers=[];meals=[];mealPhase='choose';style=0;save();render()}
+restart.onclick=()=>{if(confirm('はじめから育てなおしますか？'))reset()};
+function jump(n){screen=n;save();render();window.scrollTo({top:0,behavior:'auto'})}
+function render(){++renderId;tapCount=0;restart.hidden=screen<0;progress.hidden=screen<0||screen>=steps.length;progress.innerHTML=steps.map((_,i)=>'<span class="'+(i<screen?'done':i===screen?'active':'')+'"></span>').join('');
+if(screen===-2){app.innerHTML='<section class="panel landing"><img class="bg" alt="月明かりに灯るスズランの庭" src="'+ASSETS.night+'"><div class="landing-inner"><h1>Cocoon<br>Glimmer</h1><p class="sub">Awakening of Colors</p><p class="lead">小さな妖精と過ごす、色を思い出す旅。<br>あなたの選択が、世界に一枚だけの羽になります。</p><button class="cta" id="start">はじめる</button><p class="fine">約5分 · 正解も不正解もありません</p></div></section>';document.getElementById('start').onclick=()=>jump(-1);return}
+if(screen===-1){app.innerHTML='<section class="panel stage intro fade"><div class="scene fairy-day" id="scene"><img alt="朝露がきらめく小さな庭" src="'+ASSETS.day+'"><img class="baby-sprite pose-wide" alt="両手を広げて挨拶するグリマラちゃん" src="'+ASSETS.happy+'"><button class="tap" id="tap" aria-label="グリマラちゃんにそっと触れる"></button><span class="hint">そっとタップ</span></div><div class="story"><p class="chapter">プロローグ</p><h2>はじめまして、グリマラなの</h2><p class="narrative">森の奥、小さなお庭に暮らす真っ白な妖精。<br>もぐもぐ食べることと、葉っぱにくるまって眠ることが大好き。<br>自分の中にどんな色が眠っているのか、まだ知りません。</p><p class="speech">「はじめましてなの！ わたし、グリマラっていうの」<br>「ねぇ、いっしょにあそんでくれるの？」</p><button class="cta" id="meet">うん、あそぼう</button><div class="backrow"><button class="back" id="intro-back">← タイトルへ</button></div></div></section>';document.getElementById('meet').onclick=()=>jump(0);document.getElementById('intro-back').onclick=()=>jump(-2);wireTap();return}
+if(screen===0){renderFood();return}
+if(screen>=steps.length){result();return}
+let st=steps[screen],img=evaluate(st.img),idx=st.answerIndex??screen;const choices=st.opts?'<p class="ask">'+st.q+'</p><div class="options '+(st.drops?'dream-grid':st.two||st.food?'two':'')+'">'+st.opts.map((o,i)=>'<button class="choice '+(st.drops?'dream-choice':st.food?'food-choice':'')+'" data-choice="'+i+'">'+(st.drops?'<span class="dream-drop" aria-hidden="true" style="--drop:'+o.hex+'"></span>':st.food?'<span class="food-sprite" style="background-image:url('+ASSETS.food+');background-position:'+((i%4)/3*100)+'% '+(i>3?100:0)+'%"></span>':o.emoji?'<span class="emoji" aria-hidden="true">'+o.emoji+'</span>':'')+'<span>'+o.text+'</span></button>').join('')+'</div>':'<button class="cta" id="next">'+st.next+'</button>';
+app.innerHTML='<section class="panel stage fade '+(screen>=4?'spark':'')+'"><div class="scene '+(st.baby?'fairy-day':'')+'" id="scene"><img alt="'+evaluate(st.title)+'のイラスト" src="'+ASSETS[img]+'">'+(st.baby?'<img class="baby-sprite pose-wide" alt="グリマラちゃん" src="'+ASSETS[screen===1?'happy':'wonder']+'">':'')+'<button class="tap" id="tap" aria-label="グリマラちゃんに触れる"></button><span class="hint">そっとタップ</span></div><div class="story"><p class="chapter">'+st.ch+'</p><h2>'+evaluate(st.title)+'</h2><p class="narrative">'+evaluate(st.n)+'</p><p class="speech">'+evaluate(st.s)+'</p>'+choices+'<div class="backrow"><button class="back" id="back">← ひとつ戻る</button><span class="fine" style="margin:0">'+(screen+1)+' / '+steps.length+'</span></div></div></section>';
+app.querySelectorAll('[data-choice]').forEach(b=>b.onclick=()=>{const choice=Number(b.dataset.choice);answers[idx]=choice;answers.length=idx+1;if(st.drops){app.querySelectorAll('[data-choice]').forEach(x=>x.disabled=true);const scene=document.getElementById('scene'),drop=document.createElement('span');drop.className='dream-drop dream-fall';drop.setAttribute('aria-hidden','true');drop.style.setProperty('--drop',st.opts[choice].hex);scene.append(drop);const here=renderId;setTimeout(()=>{if(renderId===here)jump(screen+1)},850)}else jump(screen+1)});let next=document.getElementById('next');if(next)next.onclick=()=>jump(screen+1);document.getElementById('back').onclick=()=>jump(screen-1);
+wireTap();
+}
+
+function foodIcon(i,cls='food-sprite'){
+ return '<span class="'+cls+'" aria-hidden="true" style="background-image:url('+ASSETS.food+');background-size:400% 200%;background-position:'+((i%4)/3*100)+'% '+(i>3?100:0)+'%"></span>'
+}
+function mealStatus(){return '<div class="meal-progress">ごはん '+meals.length+' / 3 <span class="meal-dots" aria-label="食べた回数">'+[0,1,2].map(i=>'<span class="meal-dot '+(i<meals.length?'eaten':'')+'"></span>').join('')+'</span></div>'}
+function feedBack(){
+ if(mealPhase==='nap')mealPhase='reaction';
+ else if(mealPhase==='reaction'){meals.pop();mealPhase='choose'}
+ else if(meals.length)mealPhase='reaction';
+ else{jump(-1);return}
+ save();render();
+}
+function renderFood(){
+ let n=meals.length,idx=n?meals[n-1]:0,selected=food[idx],water=[0,1,2,3,4].includes(idx),pose,copy,controls,sceneFood='';
+ if(mealPhase==='nap'){
+   pose='sleep';copy='<p class="narrative">おなかいっぱいになったグリマラちゃんは、葉っぱの上でころんと丸まりました。</p><p class="speech">「ふぁ〜……ねむねむなの」<br>「すぅ……すぅ……」</p>';
+   controls='<button class="cta" id="meal-next">おめめが覚めたら、おさんぽへ</button>';
+ }else if(mealPhase==='reaction'){
+   pose=water?'wonder':'eat';sceneFood=foodIcon(idx,'chosen-food');let eatWord=water?'ちゅるん……ちゅるん！':'もぐもぐ……もぐもぐ！';
+   copy='<p class="narrative" id="meal-narrative">'+selected.text+'を小さな手で受け取ります。</p><p class="speech" id="meal-speech">「'+eatWord+'」</p><div class="food-reaction">'+foodIcon(idx)+'<div><div class="food-name">'+selected.text+'</div><div class="food-note" id="meal-note">'+(water?'おいしいしずくを味わっています。':'ゆっくり味わっています。')+'</div></div></div>';
+   controls='<button class="cta" id="meal-next" disabled>'+(n<3?'もうひとくちあげる':'ひとやすみ')+'</button>';
+ }else{
+   pose=n?'curious':'babySprite';
+   const line=n===0?'「ふぁ〜……おなかすいたの」<br>「きょうは、なにをもぐもぐするの？」':n===1?'「まだたべるの〜！」<br>「つぎは、なあに？」':'「いっぱいたべるの！ もうちょっとなの〜」';
+   copy='<p class="narrative">'+(n?'グリマラちゃんは、わくわくしながらあなたの手を見つめています。':'朝露がきらめくお庭。グリマラちゃんがあなたを見上げました。')+'</p><p class="speech">'+line+'</p><p class="ask">ごはんをあげる</p>';
+   controls='<div class="options two">'+food.map((o,i)=>'<button class="choice food-choice" data-food="'+i+'">'+foodIcon(i)+'<span>'+o.text+'</span></button>').join('')+'</div>';
+ }
+ let poseClass=pose==='babySprite'?'':pose==='sleep'?'sleep-pose':'pose-wide';if(mealPhase==='reaction')poseClass+=' munch';
+ app.innerHTML='<section class="panel stage fade"><div class="scene fairy-day" id="scene"><img alt="朝露の庭" src="'+ASSETS.day+'"><img id="meal-sprite" class="baby-sprite '+poseClass+'" alt="グリマラちゃん" src="'+ASSETS[pose]+'">'+sceneFood+'<button class="tap" id="tap" aria-label="グリマラちゃんに触れる"></button><span class="hint">そっとタップ</span></div><div class="story"><p class="chapter">第1章　小さな目覚め</p><h2>朝露の庭</h2>'+mealStatus()+copy+'<div class="meal-actions">'+controls+'</div><div class="backrow"><button class="back" id="back">← ひとつ戻る</button><span class="fine" style="margin:0">1 / '+steps.length+'</span></div></div></section>';
+ document.getElementById('back').onclick=feedBack;wireTap();
+ app.querySelectorAll('[data-food]').forEach(b=>b.onclick=()=>{if(mealPhase!=='choose'||meals.length>=3)return;meals.push(Number(b.dataset.food));mealPhase='reaction';save();render()});
+ const next=document.getElementById('meal-next');
+ if(next){
+   next.onclick=()=>{if(mealPhase==='nap'){answers[0]=meals[0];answers.length=1;jump(1);return}mealPhase=n<3?'choose':'nap';save();render()};
+   if(mealPhase==='reaction'){
+     const here=renderId;setTimeout(()=>{if(renderId!==here)return;let sp=document.getElementById('meal-sprite'),line=document.getElementById('meal-speech');sp.src=ASSETS[n===3?'full':idx===0||idx===4?'wonder':'happy'];sp.className='baby-sprite pose-wide';line.innerHTML=selected.reaction+'<br>'+ (n===3?'「おなか、ぽんぽこなの〜！」':n===1?'「まだたべるの〜！」':'「いっぱいたべるの〜！」');document.getElementById('meal-note').textContent=n===3?'おなかがいっぱいになったみたい。':'おいしかったみたい。';next.disabled=false},1000);
+   }
+ }
+}
+
+function wireTap(){document.getElementById('tap').onclick=()=>{const scene=document.getElementById('scene');scene.querySelector('.bubble')?.remove();const bubble=document.createElement('span');bubble.className='bubble';bubble.textContent=(screen===0&&mealPhase==='nap'?['「すぅ……」','「ねむねむなの……」','「……むにゅ……」']:screen<4?['「むにゅ？」','「くしゅぐったいの〜」','「いっしょなの」']:['✧','「ぴかってしたの！」','「きらきらなの」'])[tapCount++%3];scene.append(bubble);setTimeout(()=>bubble.remove(),1900)};
+}
+const origins=[food[7],places[3],replies[1],dreams[3],alive[0],gifts[0]];
+function mealChoices(){return (meals.length?meals:[answers[0]??7]).map(i=>food[i]).filter(Boolean)}
+function mealColor(){const items=mealChoices();if(!items.length)return food[7];if(items.every(x=>x.hex===items[0].hex))return items[0];const rgb=[0,0,0];for(const x of items){let v=parseInt(x.hex.slice(1),16);rgb[0]+=(v>>16)&255;rgb[1]+=(v>>8)&255;rgb[2]+=v&255}const hex='#'+rgb.map(c=>Math.round(c/items.length).toString(16).padStart(2,'0')).join('');return {...items[0],hex,name:'ごはんの色を重ねた色',key:'色の調和',tip:'選んだごはんの色を小物や服に取り入れて、自分の感覚を楽しみたいとき'}}
+function selections(){return [mealColor(),places[answers[1]],replies[answers[2]],dreams[answers[3]],alive[answers[4]],gifts[answers[5]]].map((x,i)=>x||origins[i])}
+
+const wingTypes=[
+ {name:'星の羽',asset:'butterfly',theme:'創造'},
+ {name:'花びらの羽',asset:'poka',theme:'ぬくもり'},
+ {name:'風の羽',asset:'freedom',theme:'勇気'},
+ {name:'いのちの羽',asset:'life',theme:'生命'},
+ {name:'波紋の羽',asset:'echo',theme:'共鳴'}
+];
+// Symbolic narrative matching, not a personality assessment. Each choice contributes.
+const themeMap={
+ meals:[[3,4],[4,0],[1,4],[0,2],[2,3],[2,1],[3,2],[1,0]],
+ places:[[3,1],[2,3],[1,3],[0,4]],
+ replies:[[1,4],[0,4],[2,1],[4,1]],
+ dreams:[[0,2],[1,4],[2,0],[3,4]],
+ alive:[[0,4],[1,4],[0,2],[3,4],[2,0]]
+};
+function themeScores(a=answers,ms=meals){
+ const score=[0,0,0,0,0]; const add=(pair,p,q)=>{if(!pair)return;score[pair[0]]+=p;score[pair[1]]+=q};
+ for(const i of (ms.length?ms:[a[0]]))add(themeMap.meals[i],.55,.2);
+ add(themeMap.places[a[1]],1,.25);add(themeMap.replies[a[2]],1.25,.35);add(themeMap.dreams[a[3]],1.6,.45);add(themeMap.alive[a[4]],2.2,.6);
+ if(a[5]>=0&&a[5]<5)score[a[5]]+=2.5;
+ return score;
+}
+function outcome(a=answers,ms=meals){const scores=themeScores(a,ms),max=Math.max(...scores),preferred=a[5];if(scores[preferred]===max)return preferred;return scores.indexOf(max)}
+
+function result(){const sel=selections(),type=outcome(),last=gifts[type],wing=wingTypes[type],key=['fairy','butterfly','wing'][style];
+app.innerHTML='<section class="panel result fade"><div class="result-art"><canvas class="preview" id="wallpaper" width="941" height="1672" aria-label="あなたの色を宿した待ち受け"></canvas><div class="tabs" role="group" aria-label="アートの種類">'+['妖精','蝶','羽のアート'].map((s,i)=>'<button class="tab '+(i===style?'selected':'')+'" data-style="'+i+'" aria-pressed="'+(i===style)+'">'+s+'</button>').join('')+'</div><button id="download" class="cta download" disabled>待ち受け画像を保存</button><p class="fine" id="status" role="status">羽の光を描いています…</p></div><div class="result-copy"><p class="chapter">羽化おめでとう · Your Soul Colors</p><h2>'+last.title+'</h2><span class="eng">'+last.en+'</span><p class="wing-label" style="color:var(--gold);font-size:13px;margin:8px 0 2px">'+wing.name+'　／　'+wing.theme+'</p><div class="colors">'+sel.map(s=>'<div class="swatch" style="background:'+s.hex+'" title="'+s.name+'"></div>').join('')+'</div><p class="fine" style="margin:0">ごはんで出会った色</p><div class="meal-palette">'+mealChoices().map(s=>'<span class="meal-color"><i style="background:'+s.hex+'"></i>'+s.name+'</span>').join('')+'</div><h3>あなたの中に眠る可能性</h3><p>'+last.poss+'</p><h3>色から見えるキーワード</h3><div class="key">'+[...new Set([...mealChoices().map(s=>s.key),...sel.slice(1).map(s=>s.key)])].map(k=>'<span class="pill">'+k+'</span>').join('')+'</div><h3>あなたを後押しする色</h3><div class="colorlist">'+[sel[4],sel[1],sel[3],sel[0],sel[5]].map(s=>'<div class="coloritem"><span class="dot" style="background:'+s.hex+'"></span><div><b>'+s.name+'</b><small>'+s.tip+'</small></div></div>').join('')+'</div><div class="lastwords"><b>グリマラちゃんからの言葉</b><p>「'+last.quote+'」<br>「あなたのいろで、せかいをきらきらにしていいの〜！」</p></div><p class="fine">これは性格診断ではなく、選んだ物語を色に翻訳した自己発見のヒントです。色の意味や提案は象徴的なものです。</p><button class="smallbtn" id="again">もう一度、色を思い出す</button></div></section>';
+app.querySelectorAll('[data-style]').forEach(b=>b.onclick=()=>{style=Number(b.dataset.style);save();render()});document.getElementById('again').onclick=reset;drawWallpaper(key,sel,renderId,type)}
+function hexHsl(hex){let n=parseInt(hex.slice(1),16);return rgbHsl((n>>16)&255,(n>>8)&255,n&255)}
+function rgbHsl(r,g,b){r/=255;g/=255;b/=255;let max=Math.max(r,g,b),min=Math.min(r,g,b),d=max-min,l=(max+min)/2,h=0,s=0;if(d){s=d/(1-Math.abs(2*l-1));if(max===r)h=((g-b)/d+6)%6;else if(max===g)h=(b-r)/d+2;else h=(r-g)/d+4;h*=60}return [h,s,l]}
+function hslRgb(h,s,l){h=((h%360)+360)%360;s=Math.max(0,Math.min(1,s));let a=s*Math.min(l,1-l);const f=n=>{const k=(n+h/30)%12;return Math.round(255*(l-a*Math.max(-1,Math.min(k-3,9-k,1))))};return[f(0),f(8),f(4)]}
+function diff(a,b){return ((a-b+540)%360)-180}
+function smooth(a,b,x){let t=Math.max(0,Math.min(1,(x-a)/(b-a)));return t*t*(3-2*t)}
+function recolor(data,w,h,sel,key){
+const defs=origins.map(s=>hexHsl(s.hex)),targets=sel.map(s=>hexHsl(s.hex));
+const delta=defs.map((d,i)=>diff(targets[i][0],d[0]));const sat=defs.map((d,i)=>Math.max(.25,Math.min(1.18,targets[i][1]/Math.max(.15,d[1]))));
+const changed=sel.map((s,i)=>s.hex!==origins[i].hex);if(!changed.some(Boolean))return;
+const gauss=(h,c,s)=>Math.exp(-.5*Math.pow(diff(h,c)/s,2));
+const hueLut=Array.from({length:361},(_,h)=>[gauss(h,314,28),gauss(h,265,21),gauss(h,232,21),gauss(h,168,29),gauss(h,324,23),gauss(h,220,90),gauss(h,325,25)]);
+for(let y=0;y<h;y++)for(let x=0;x<w;x++){
+let off=4*(y*w+x),nx=x/w,ny=y/h,area=1;
+if(key!=='wing')area=smooth(.235,.31,ny)*(1-smooth(.76,.86,ny));
+if(area<.005)continue;
+let [hu,sa,l]=rgbHsl(data[off],data[off+1],data[off+2]);
+const band=hueLut[Math.round(hu)];let mask=area*smooth(.12,.34,l)*smooth(.10,.30,sa)*smooth(80,125,hu)*(1-smooth(345,360,hu));
+if(key==='fairy'){let center=(1-smooth(.10,.20,Math.abs(nx-.5)))*smooth(.32,.45,ny)*(1-smooth(.69,.78,ny));let jewel=band[6]*smooth(.40,.72,sa);mask*=1-center*(1-jewel)}
+if(mask<.005)continue;
+let strength=smooth(.38,.82,sa),pale=smooth(.55,.83,l)*(1-smooth(.26,.65,sa));
+let weights=[band[0]*(1-strength)*1.2,band[1],band[2],band[3],band[4]*strength*1.8,pale*band[5]];
+let total=weights[0]+weights[1]+weights[2]+weights[3]+weights[4]+weights[5]+.12;
+let shift=0,satShift=0;for(let i=0;i<6;i++){if(changed[i]){shift+=weights[i]*delta[i]/total;satShift+=weights[i]*(sat[i]-1)/total}}
+let [r,g,b]=hslRgb(hu+shift*mask,sa*(1+satShift*mask),l);data[off]=r;data[off+1]=g;data[off+2]=b;
+}}
+
+let cachedWallpaper=null;
+function loadArt(key){return new Promise((resolve,reject)=>{let img=new Image();img.onload=()=>resolve(img);img.onerror=reject;img.src=ASSETS[key]})}
+function makeSurface(w,h){const canvas=document.createElement('canvas');canvas.width=w;canvas.height=h;return canvas}
+async function coloredBase(assetKey,sel,maskKey){
+ const cacheKey=assetKey+'|'+sel.map(x=>x.hex).join('|');
+ if(cachedWallpaper?.key===cacheKey)return cachedWallpaper.canvas;
+ const image=await loadArt(assetKey),c=makeSurface(image.naturalWidth,image.naturalHeight),ctx=c.getContext('2d',{willReadFrequently:true});ctx.drawImage(image,0,0);
+ if(sel.some((s,i)=>s.hex!==origins[i].hex)){let data=ctx.getImageData(0,0,c.width,c.height);recolor(data.data,c.width,c.height,sel,maskKey);ctx.putImageData(data,0,0)}
+ cachedWallpaper={key:cacheKey,canvas:c};return c;
+}
+function tintedAdult(image,target){
+ const c=makeSurface(image.naturalWidth,image.naturalHeight),ctx=c.getContext('2d',{willReadFrequently:true});ctx.drawImage(image,0,0);
+ if(target.hex===origins[4].hex)return c;
+ const shift=diff(hexHsl(target.hex)[0],hexHsl(origins[4].hex)[0]),data=ctx.getImageData(0,0,c.width,c.height),pixels=data.data;
+ for(let y=Math.floor(c.height*.29);y<Math.ceil(c.height*.47);y++)for(let x=Math.floor(c.width*.30);x<Math.ceil(c.width*.72);x++){let i=4*(y*c.width+x);if(!pixels[i+3])continue;let [h,sa,l]=rgbHsl(pixels[i],pixels[i+1],pixels[i+2]);if(h<285||h>350||sa<.42)continue;let amount=smooth(.42,.68,sa);let [r,g,b]=hslRgb(h+shift*amount,sa,l);pixels[i]=r;pixels[i+1]=g;pixels[i+2]=b}
+ ctx.putImageData(data,0,0);return c;
+}
+async function drawWallpaper(key,sel,id,type=0){
+ try{
+  // Five actual wing designs; new fairy and macro views reuse each butterfly, not extra full-size files.
+  const assetKey=type===0?key:wingTypes[type].asset;
+  const base=await coloredBase(assetKey,sel,type===0?key:'butterfly');
+  if(id!==renderId)return;const canvas=document.getElementById('wallpaper'),ctx=canvas.getContext('2d');canvas.width=base.width;canvas.height=base.height;
+  const w=canvas.width,h=canvas.height;
+  if(type!==0&&key==='wing'){const size=.39;ctx.drawImage(base,w*(1-size),h*.29,w*size,h*size,0,0,w,h)}
+  else{ctx.drawImage(base,0,0);if(type!==0&&key==='fairy'){
+   const adult=await loadArt('adult');if(id!==renderId)return;
+   const sprite=tintedAdult(adult,sel[4]),sh=h*.365,sw=sh*sprite.width/sprite.height;ctx.drawImage(sprite,(w-sw)/2,h*.375,sw,sh);
+  }}
+  if(id!==renderId)return;
+  const status=document.getElementById('status'),btn=document.getElementById('download');status.textContent='画像を保存して、スマホの壁紙として設定できます。';btn.disabled=false;
+  btn.onclick=()=>{canvas.toBlob(blob=>{if(!blob)return;const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='Cocoon-Glimmer-'+wingTypes[type].asset+'-'+key+'.png';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)},'image/png')}
+ }catch(e){if(id===renderId){console.error(e);document.getElementById('status').textContent='画像の読み込みに失敗しました。種類を選び直してください。'}}
+}
+try{const prev=JSON.parse(localStorage.getItem('cocoon-glimmer-v4'));if(prev&&Number.isInteger(prev.screen)&&prev.screen>=-2&&prev.screen<=steps.length&&Array.isArray(prev.answers)){screen=prev.screen;answers=prev.answers;meals=Array.isArray(prev.meals)&&prev.meals.length<=3&&prev.meals.every(a=>Number.isInteger(a)&&a>=0&&a<8)?prev.meals:[];mealPhase=['choose','reaction','nap'].includes(prev.mealPhase)?prev.mealPhase:'choose';if(screen===0&&((mealPhase==='reaction'&&!meals.length)||(mealPhase==='nap'&&meals.length!==3)||mealPhase==='choose'&&meals.length>=3)){mealPhase=meals.length===3?'reaction':'choose'}style=Math.max(0,Math.min(2,prev.style||0));if(screen>0&&(meals.length!==3||answers.length<1)||screen>=steps.length&&answers.length<6){screen=-2;answers=[];meals=[];mealPhase='choose'}const limits=[8,4,4,4,5,5];if(answers.some((a,i)=>!Number.isInteger(a)||a<0||a>=limits[i])){screen=-2;answers=[];meals=[];mealPhase='choose'}}}catch{}
+render();
+</script></body></html>
